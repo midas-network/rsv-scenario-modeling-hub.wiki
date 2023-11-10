@@ -24,6 +24,8 @@
 
 - Jones, Jefferson M. “Use of Nirsevimab for the Prevention of Respiratory Syncytial Virus Disease Among Infants and Young Children: Recommendations of the Advisory Committee on Immunization Practices — United States, 2023.” MMWR. Morbidity and Mortality Weekly Report 72 (2023). https://doi.org/10.15585/mmwr.mm7234a4.
 
+- Lang, John C. “Use of Mathematical Modelling to Assess Respiratory Syncytial Virus Epidemiology and Interventions: A Literature Review.” Journal of Mathematical Biology 84, no. 4 (February 26, 2022): 26. https://doi.org/10.1007/s00285-021-01706-y.
+
 - McLaughlin, John M, Farid Khan, Elizabeth Begier, David L Swerdlow, Luis Jodar, and Ann R Falsey. “Rates of Medically Attended RSV Among US Adults: A Systematic Review and Meta-Analysis.” Open Forum Infectious Diseases 9, no. 7 (July 1, 2022): ofac300. https://doi.org/10.1093/ofid/ofac300.
 
 - Melgar, Michael. “Use of Respiratory Syncytial Virus Vaccines in Older Adults: Recommendations of the Advisory Committee on Immunization Practices — United States, 2023.” MMWR. Morbidity and Mortality Weekly Report 72 (2023). https://doi.org/10.15585/mmwr.mm7229a4.
