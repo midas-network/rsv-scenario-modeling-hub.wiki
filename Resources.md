@@ -1,5 +1,9 @@
 # RSV resources
 
+## RSV Data
+
+- MIDAS Data Catalog contains link and associated metadata to RSV resources for the US at national and state level: https://midasnetwork.us/catalog/
+
 ## RSV publication
 
 - A Population-Weighted, Condition-Adjusted Estimate of Palivizumab Efficacy in Preventing RSV-Related Hospitalizations among US High-Risk Children.” Accessed October 27, 2023. https://www.tandfonline.com/doi/full/10.4161/hv.32082.
@@ -36,9 +40,5 @@
 
 - Zheng, Zhe, Daniel M. Weinberger, and Virginia E. Pitzer. “Predicted Effectiveness of Vaccines and Extended Half-Life Monoclonal Antibodies against RSV Hospitalizations in Children.” NPJ Vaccines 7, no. 1 (October 27, 2022): 127. https://doi.org/10.1038/s41541-022-00550-5.
 
-
-## RSV Data
-
-- MIDAS Data Catalog contains link and associated metadata to RSV resources for the US at national and state level: https://midasnetwork.us/catalog/
 
 	
