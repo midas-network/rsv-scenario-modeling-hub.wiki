@@ -12,6 +12,8 @@
 
 - Griffin, M. Pamela, Yuan Yuan, Therese Takas, Joseph B. Domachowske, Shabir A. Madhi, Paolo Manzoni, Eric A.F. Simões, et al. “Single-Dose Nirsevimab for Prevention of RSV in Preterm Infants.” New England Journal of Medicine 383, no. 5 (July 30, 2020): 415–25. https://doi.org/10.1056/NEJMoa1913556.
 
+- Hall, C. B., E. E. Walsh, C. E. Long, and K. C. Schnabel. “Immunity to and Frequency of Reinfection with Respiratory Syncytial Virus.” The Journal of Infectious Diseases 163, no. 4 (April 1991): 693–98. https://doi.org/10.1093/infdis/163.4.693.
+
 - Hall, Caroline Breese, Geoffrey A. Weinberg, Marika K. Iwane, Aaron K. Blumkin, Kathryn M. Edwards, Mary A. Staat, Peggy Auinger, et al. “The Burden of Respiratory Syncytial Virus Infection in Young Children.” The New England Journal of Medicine 360, no. 6 (February 5, 2009): 588–98. https://doi.org/10.1056/NEJMoa0804877.
 
 - Hammitt, Laura L., Ron Dagan, Yuan Yuan, Manuel Baca Cots, Miroslava Bosheva, Shabir A. Madhi, William J. Muller, et al. “Nirsevimab for Prevention of RSV in Healthy Late-Preterm and Term Infants.” New England Journal of Medicine 386, no. 9 (March 3, 2022): 837–46. https://doi.org/10.1056/NEJMoa2110275.
