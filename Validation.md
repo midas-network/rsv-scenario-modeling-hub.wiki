@@ -189,10 +189,14 @@ To test a submission file, the function requires multiple parameters:
  files that can be used to test the function. Please refer to the package documentation for 
  more information
 * `js_def`: path to a JSON file containing the round specific and scenario information, 
- following the [Consortium of Infectious Disease Modeling Hubs standard](https://github.com/Infectious-Disease-Modeling-Hubs/schemas)
+ following the 
+ [Consortium of Infectious Disease Modeling Hubs standard](https://github.com/Infectious-Disease-Modeling-Hubs/schemas)
 * `lst_gs`: This parameter can be set to `NULL` is no COVID-19 observed data comparison is required. 
 * `pop_path`: path to a table containing the population size of each 
 geographical entities by FIPS (in a column "location") and by location name. 
+* `merge_sample_col`:  Boolean to indicate if for the output type 
+   `"sample"`, the output_type_id column is set to `NA` and the sample identifier information is
+   contained into 2 columns: `"run_grouping"` and `"stochastic_run"`
 
 ### Run the Validation
 
@@ -202,7 +206,7 @@ Run without testing against observed data:
 js_def <- "https://raw.githubusercontent.com/midas-network/rsv-scenario-modeling-hub/main/hub-config/tasks.json"
 pop_path <- "https://raw.githubusercontent.com/midas-network/rsv-scenario-modeling-hub/main/auxialiary-data/locations.csv"
 lst_gs <- NULL
-validate_submission("PATH/TO/SUBMISSION", js_def, lst_gs, pop_path)
+validate_submission("PATH/TO/SUBMISSION", js_def, lst_gs, pop_path, merge_sample_col = TRUE)
 ```
 
 ## File Visualization Running Locally (only for quantiles values)
