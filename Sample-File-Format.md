@@ -71,7 +71,7 @@ populate these 2 columns.
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA||||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA||||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA||||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_||||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_||||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_||||
@@ -79,23 +79,23 @@ populate these 2 columns.
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA||||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA||||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA||||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA||||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA||||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA||||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA||||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA||||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA||||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA||||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA||||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA||||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA||||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA||||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA||||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA||||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA||||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA||||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA||||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA||||
 
 ### "Group" Information
 
@@ -158,7 +158,7 @@ and the runs are not stochastic:
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|2|1||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|2|1||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|1||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|1||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|2|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|3|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|3|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_|3|1||
@@ -166,23 +166,23 @@ and the runs are not stochastic:
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|4|1||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|4|1||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|4|1||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|4|1||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|4|1||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|5|1||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|5|1||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|5|1||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|5|1||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|5|1||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|6|1||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|6|1||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|6|1||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|6|1||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|6|1||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|7|1||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|7|1||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|7|1||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|7|1||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|7|1||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|8|1||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|8|1||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|8|1||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|8|1||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|8|1||
 
 #### Example 2 (grouped by `age_group` and `horizon`)
 
@@ -198,7 +198,7 @@ for every stochastic run:
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|2|2||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|2|2||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|2||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|2||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|2|2||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|3|3||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|3|3||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_|3|3||
@@ -206,23 +206,23 @@ for every stochastic run:
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|4|4||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|4|4||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|4|4||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|4|4||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|4|4||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|5|5||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|5|5||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|5|5||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|5|5||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|5|5||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|6|6||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|6|6||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|6|6||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|6|6||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|6|6||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|7|7||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|7|7||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|7|7||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|7|7||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|7|7||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|8|8||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|8|8||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|8|8||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|8|8||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|8|8||
 
 #### Example 3 (grouped by `age_group` and `horizon`)
 
@@ -238,7 +238,7 @@ stochastic runs:
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|2|2||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|2|2||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|2||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|2||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|2|2||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|3||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|3||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_|1|3||
@@ -246,23 +246,23 @@ stochastic runs:
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|2|4||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|2|4||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|4||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|4||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|2|4||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|3|5||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|3|5||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|3|5||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|3|5||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|3|5||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|4|6||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|4|6||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|4|6||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|4|6||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|4|6||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|3|7||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|3|7||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|3|7||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|3|7||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|3|7||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|4|8||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|4|8||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|4|8||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|4|8||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|4|8||
 
 #### Example 4 (grouped by `age_group`, `horizon`, `scenario_id`)
 
@@ -280,7 +280,7 @@ same `run_grouping` set but different stochastic runs.
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|1|2||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|1|2||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|1|2||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|1|2||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|1|2||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|3||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|3||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_|1|3||
@@ -288,23 +288,23 @@ same `run_grouping` set but different stochastic runs.
 |2023-11-12|B|inc hosp|06|1|0-130|sample|NA|1|4||
 |2023-11-12|B|inc hosp|06|2|0-130|sample|NA|1|4||
 |2023-11-12|B|inc hosp|06|1|65-130|sample|NA|1|4||
-|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|1|4||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|1|4||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|2|5||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|2|5||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|2|5||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|2|5||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|2|5||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|2|6||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|2|6||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|2|6||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|2|6||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|2|6||
 |2023-11-12|A|inc hosp|47|1|0-130|sample|NA|2|7||
 |2023-11-12|A|inc hosp|47|2|0-130|sample|NA|2|7||
 |2023-11-12|A|inc hosp|47|1|65-130|sample|NA|2|7||
-|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|2|7||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|2|7||
 |2023-11-12|B|inc hosp|47|1|0-130|sample|NA|2|8||
 |2023-11-12|B|inc hosp|47|2|0-130|sample|NA|2|8||
 |2023-11-12|B|inc hosp|47|1|65-130|sample|NA|2|8||
-|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|2|8||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|2|8||
 
 Additional examples are available in the repository as .parquet files. 
 They all contain required and optional targets.
