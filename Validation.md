@@ -11,6 +11,8 @@ The name and number of the columns are corresponding to the expected format:
 The order of the column is not important but it should contain the
 expected number of columns with each name correctly spelled.
 
+The column should be in the expected format (no "factor" column accepted)
+
 *Remarks:*If one column is missing, the submission test will directly
 stop and return an error message without running all the other tests.
 
@@ -25,7 +27,8 @@ The `origin_date` is the start date for scenarios
 (first date of simulated transmission/outcomes)
 
  * The `origin_date` column contains:
-     * one unique date value in the `YYYY-MM-DD` format.
+     * one unique date value in the `YYYY-MM-DD` format (character or date
+       format accepted, datetime will return a warning).
      * the date in the submission file is matching the date in the name of the 
      file.
      * the date in the submission file matching the projection starting date.
@@ -179,7 +182,8 @@ library(SMHvalidation)
 ```
 The package contains a `validate_submission()` function allowing the user to check their SMH submissions locally. 
 
-To validate round 1, please use the SMHvalidation package version 0.0.21 (last version).
+To validate round 1, please use the SMHvalidation package version 0.0.22 (last version) to have all the tests. 
+The version 0.0.21 will also work, but does not include test on column and `origin_date` format.
 
 ### Prerequisite
 
