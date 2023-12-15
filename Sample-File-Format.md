@@ -62,7 +62,7 @@ the two columns: `"run_grouping"` and  `"stochastic_run"` are empty as the
 following sections and the next examples will provide information on how to 
 populate these 2 columns. 
 
-|origin_date|scenario_id|location|target|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
+|origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_||||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_||||
@@ -149,7 +149,7 @@ all the possible values for `"age_group"` and `"horizon"`.
 For example, if a model run has different `run_grouping` (model run independent)
 and the runs are not stochastic:
 
-|origin_date|scenario_id|location|target|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
+|origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
@@ -189,7 +189,7 @@ and the runs are not stochastic:
 For example, if a model run has different `run_grouping` (model run independent)
 for every stochastic run:
 
-|origin_date|scenario_id|location|target|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
+|origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
@@ -229,7 +229,7 @@ for every stochastic run:
 For example, each model run has a `run_grouping` set replicated in multiple 
 stochastic runs:
 
-|origin_date|scenario_id|location|target|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
+|origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
@@ -271,7 +271,7 @@ For example, each model run has a `run_grouping` set grouped by
 stochastic runs. The scenarios are assumed to share the 
 same `run_grouping` set but different stochastic runs.
 
-|origin_date|scenario_id|location|target|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
+|origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
 |_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
@@ -308,6 +308,47 @@ same `run_grouping` set but different stochastic runs.
 
 Additional examples are available in the repository as .parquet files. 
 They all contain required and optional targets.
+
+#### Example 5: (grouped by `age_group`, `horizon`, `scenario_id`)
+
+For example, each model stochastic run has a `run_grouping` set grouped by 
+`age_group`, `horizon`, `scenario_id` (model run independent)
+
+|origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|1|1||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_|1|1||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**65-130**_|_**sample**_|_**NA**_|1|1||
+|2023-11-12|B|inc hosp|06|1|0-130|sample|NA|1|1||
+|2023-11-12|B|inc hosp|06|2|0-130|sample|NA|1|1||
+|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|1|1||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|1|1||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**0-130**_|_**sample**_|_**NA**_|2|2||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**0-130**_|_**sample**_|_**NA**_|2|2||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**1**_|_**65-130**_|_**sample**_|_**NA**_|2|2||
+|_**2023-11-12**_|_**A**_|_**inc hosp**_|_**06**_|_**2**_|_**65-130**_|_**sample**_|_**NA**_|2|2||
+|2023-11-12|B|inc hosp|06|1|0-130|sample|NA|2|2||
+|2023-11-12|B|inc hosp|06|2|0-130|sample|NA|2|2||
+|2023-11-12|B|inc hosp|06|1|65-130|sample|NA|2|2||
+|2023-11-12|B|inc hosp|06|2|65-130|sample|NA|2|2||
+|2023-11-12|A|inc hosp|47|1|0-130|sample|NA|3|3||
+|2023-11-12|A|inc hosp|47|2|0-130|sample|NA|3|3||
+|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|3|3||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|3|3||
+|2023-11-12|B|inc hosp|47|1|0-130|sample|NA|3|3||
+|2023-11-12|B|inc hosp|47|2|0-130|sample|NA|3|3||
+|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|3|3||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|3|3||
+|2023-11-12|A|inc hosp|47|1|0-130|sample|NA|4|4||
+|2023-11-12|A|inc hosp|47|2|0-130|sample|NA|4|4||
+|2023-11-12|A|inc hosp|47|1|65-130|sample|NA|4|4||
+|2023-11-12|A|inc hosp|47|2|65-130|sample|NA|4|4||
+|2023-11-12|B|inc hosp|47|1|0-130|sample|NA|4|4||
+|2023-11-12|B|inc hosp|47|2|0-130|sample|NA|4|4||
+|2023-11-12|B|inc hosp|47|1|65-130|sample|NA|4|4||
+|2023-11-12|B|inc hosp|47|2|65-130|sample|NA|4|4|| 
+
 
 ## Validation
 
