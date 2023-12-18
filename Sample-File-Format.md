@@ -311,8 +311,9 @@ They all contain required and optional targets.
 
 #### Example 5: (grouped by `age_group`, `horizon`, `scenario_id`)
 
-For example, each model stochastic run has a `run_grouping` set grouped by 
-`age_group`, `horizon`, `scenario_id` (model run independent)
+For example, each model run has a `run_grouping` set grouped by 
+`age_group`, `horizon`, `scenario_id` (model run independent) with 
+one stochastic run per grouping.
 
 |origin_date|scenario_id|target|location|horizon|age_group|output_type|output_type_id|run_grouping|stochastic_run|value|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
